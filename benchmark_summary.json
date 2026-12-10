@@ -1,0 +1,302 @@
+[
+  {
+    "rows": 1000,
+    "query": "Q1",
+    "index": "without_index",
+    "mean_ms": 0.1938,
+    "min_ms": 0.191,
+    "max_ms": 0.196,
+    "stdev_ms": 0.0019235384061671362,
+    "samples": [
+      0.194,
+      0.193,
+      0.191,
+      0.195,
+      0.196
+    ],
+    "plan": [
+      {
+        "node": "Seq Scan",
+        "index": null
+      }
+    ]
+  },
+  {
+    "rows": 1000,
+    "query": "Q1",
+    "index": "with_index",
+    "mean_ms": 0.089,
+    "min_ms": 0.078,
+    "max_ms": 0.114,
+    "stdev_ms": 0.0146799182559032,
+    "samples": [
+      0.078,
+      0.079,
+      0.114,
+      0.085,
+      0.089
+    ],
+    "plan": [
+      {
+        "node": "Index Scan",
+        "index": "idx_1000_ticket_code"
+      }
+    ]
+  },
+  {
+    "rows": 1000,
+    "query": "Q2",
+    "index": "without_index",
+    "mean_ms": 0.17559999999999998,
+    "min_ms": 0.173,
+    "max_ms": 0.179,
+    "stdev_ms": 0.0024083189157584613,
+    "samples": [
+      0.179,
+      0.174,
+      0.175,
+      0.177,
+      0.173
+    ],
+    "plan": [
+      {
+        "node": "Sort",
+        "index": null
+      },
+      {
+        "node": "Seq Scan",
+        "index": null
+      }
+    ]
+  },
+  {
+    "rows": 1000,
+    "query": "Q2",
+    "index": "with_index",
+    "mean_ms": 0.1298,
+    "min_ms": 0.121,
+    "max_ms": 0.149,
+    "stdev_ms": 0.010986355173577812,
+    "samples": [
+      0.127,
+      0.126,
+      0.149,
+      0.126,
+      0.121
+    ],
+    "plan": [
+      {
+        "node": "Sort",
+        "index": null
+      },
+      {
+        "node": "Bitmap Heap Scan",
+        "index": null
+      },
+      {
+        "node": "Bitmap Index Scan",
+        "index": "idx_1000_show_status_seat"
+      }
+    ]
+  },
+  {
+    "rows": 10000,
+    "query": "Q1",
+    "index": "without_index",
+    "mean_ms": 1.1142,
+    "min_ms": 1.062,
+    "max_ms": 1.275,
+    "stdev_ms": 0.09045551392811821,
+    "samples": [
+      1.09,
+      1.072,
+      1.062,
+      1.275,
+      1.072
+    ],
+    "plan": [
+      {
+        "node": "Seq Scan",
+        "index": null
+      }
+    ]
+  },
+  {
+    "rows": 10000,
+    "query": "Q1",
+    "index": "with_index",
+    "mean_ms": 0.08679999999999999,
+    "min_ms": 0.086,
+    "max_ms": 0.088,
+    "stdev_ms": 0.0010954451150103333,
+    "samples": [
+      0.086,
+      0.088,
+      0.088,
+      0.086,
+      0.086
+    ],
+    "plan": [
+      {
+        "node": "Index Scan",
+        "index": "idx_10000_ticket_code"
+      }
+    ]
+  },
+  {
+    "rows": 10000,
+    "query": "Q2",
+    "index": "without_index",
+    "mean_ms": 1.0154,
+    "min_ms": 1.01,
+    "max_ms": 1.022,
+    "stdev_ms": 0.004669047011971496,
+    "samples": [
+      1.012,
+      1.01,
+      1.016,
+      1.022,
+      1.017
+    ],
+    "plan": [
+      {
+        "node": "Sort",
+        "index": null
+      },
+      {
+        "node": "Seq Scan",
+        "index": null
+      }
+    ]
+  },
+  {
+    "rows": 10000,
+    "query": "Q2",
+    "index": "with_index",
+    "mean_ms": 0.3822,
+    "min_ms": 0.36,
+    "max_ms": 0.41,
+    "stdev_ms": 0.019728152473052308,
+    "samples": [
+      0.373,
+      0.374,
+      0.41,
+      0.36,
+      0.394
+    ],
+    "plan": [
+      {
+        "node": "Sort",
+        "index": null
+      },
+      {
+        "node": "Bitmap Heap Scan",
+        "index": null
+      },
+      {
+        "node": "Bitmap Index Scan",
+        "index": "idx_10000_show_status_seat"
+      }
+    ]
+  },
+  {
+    "rows": 100000,
+    "query": "Q1",
+    "index": "without_index",
+    "mean_ms": 9.634599999999999,
+    "min_ms": 9.431,
+    "max_ms": 9.863,
+    "stdev_ms": 0.15318877243453594,
+    "samples": [
+      9.629,
+      9.621,
+      9.629,
+      9.863,
+      9.431
+    ],
+    "plan": [
+      {
+        "node": "Seq Scan",
+        "index": null
+      }
+    ]
+  },
+  {
+    "rows": 100000,
+    "query": "Q1",
+    "index": "with_index",
+    "mean_ms": 0.0922,
+    "min_ms": 0.09,
+    "max_ms": 0.095,
+    "stdev_ms": 0.002167948338867882,
+    "samples": [
+      0.095,
+      0.09,
+      0.091,
+      0.094,
+      0.091
+    ],
+    "plan": [
+      {
+        "node": "Index Scan",
+        "index": "idx_100000_ticket_code"
+      }
+    ]
+  },
+  {
+    "rows": 100000,
+    "query": "Q2",
+    "index": "without_index",
+    "mean_ms": 9.402,
+    "min_ms": 9.001,
+    "max_ms": 10.168,
+    "stdev_ms": 0.4623591677473257,
+    "samples": [
+      10.168,
+      9.143,
+      9.217,
+      9.001,
+      9.481
+    ],
+    "plan": [
+      {
+        "node": "Sort",
+        "index": null
+      },
+      {
+        "node": "Seq Scan",
+        "index": null
+      }
+    ]
+  },
+  {
+    "rows": 100000,
+    "query": "Q2",
+    "index": "with_index",
+    "mean_ms": 2.7144,
+    "min_ms": 2.654,
+    "max_ms": 2.816,
+    "stdev_ms": 0.060838310298692515,
+    "samples": [
+      2.713,
+      2.699,
+      2.654,
+      2.816,
+      2.69
+    ],
+    "plan": [
+      {
+        "node": "Sort",
+        "index": null
+      },
+      {
+        "node": "Bitmap Heap Scan",
+        "index": null
+      },
+      {
+        "node": "Bitmap Index Scan",
+        "index": "idx_100000_show_status_seat"
+      }
+    ]
+  }
+]
